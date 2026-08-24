@@ -1,15 +1,27 @@
 # Cable Pull
 
-Cables
+Cables This tree is a working copy of third-party source kept in Dave Robinson's Historical Dev archive. It is published for catalogue/reference; authorship stays with the original authors noted below.
 
-**Target:** v4.0
-## Contents
+**Language:** VB.NET  
+**Target:** v4.0  
+**Output:** Library, WinExe
 
-- `Cable Pull.sln`
-- `Test/Test.vbproj`
-- `Things/Thing.vbproj`
-- `Cables/Cables.vbproj`
-- `DataStructure/DataStructure.vbproj`
+## What it is
+
+Cables This tree is a working copy of third-party source kept in Dave Robinson's Historical Dev archive. It is published for catalogue/reference; authorship stays with the original authors noted below.
+
+## Solution structure
+
+| Project | Language | Path |
+|---------|----------|------|
+| `Test` | VB.NET | `Test/Test.vbproj` |
+| `Thing` | VB.NET | `Things/Thing.vbproj` |
+| `Cables` | VB.NET | `Cables/Cables.vbproj` |
+| `DataStructure` | VB.NET | `DataStructure/DataStructure.vbproj` |
+
+## How to open
+
+Open `Cable Pull.sln` in Visual Studio.
 
 ## Attribution and provenance
 
