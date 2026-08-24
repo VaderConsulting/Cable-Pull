@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<config>
+  <Tables Count="6">
+    <Table1 Name="Cable">
+      <Fields Count="19">
+        <Field1 Name="CableNumber" OrdinalPosition="1" Type="nvarchar" Length="18" Null="True"></Field1>
+        <Field2 Name="CableDescription" OrdinalPosition="2" Type="nvarchar" Length="40" Null="True"></Field2>
+        <Field3 Name="SystemIMS" OrdinalPosition="3" Type="nvarchar" Length="6" Null="True"></Field3>
+        <Field4 Name="VGPartNumber" OrdinalPosition="4" Type="nvarchar" Length="2" Null="True"></Field4>
+        <Field5 Name="FromItem" OrdinalPosition="5" Type="nvarchar" Length="12" Null="True"></Field5>
+        <Field6 Name="FromConnectorType" OrdinalPosition="6" Type="nvarchar" Length="5" Null="True"></Field6>
+        <Field7 Name="FromNode" OrdinalPosition="7" Type="nvarchar" Length="18" Null="True"></Field7>
+        <Field8 Name="FromCompartment" OrdinalPosition="8" Type="nvarchar" Length="7" Null="True"></Field8>
+        <Field9 Name="ToItem" OrdinalPosition="9" Type="nvarchar" Length="12" Null="True"></Field9>
+        <Field10 Name="ToConnectorType" OrdinalPosition="10" Type="nvarchar" Length="5" Null="True"></Field10>
+        <Field11 Name="ToNode" OrdinalPosition="11" Type="nvarchar" Length="18" Null="True"></Field11>
+        <Field12 Name="ToCompartment" OrdinalPosition="12" Type="nvarchar" Length="7" Null="True"></Field12>
+        <Field13 Name="FromDrawing" OrdinalPosition="13" Type="nvarchar" Length="19" Null="True"></Field13>
+        <Field14 Name="FromSheet" OrdinalPosition="14" Type="nvarchar" Length="20" Null="True"></Field14>
+        <Field15 Name="ToDrawing" OrdinalPosition="15" Type="nvarchar" Length="19" Null="True"></Field15>
+        <Field16 Name="ToSheet" OrdinalPosition="16" Type="nvarchar" Length="20" Null="True"></Field16>
+        <Field17 Name="CablePlan" OrdinalPosition="17" Type="nvarchar" Length="19" Null="True"></Field17>
+        <Field18 Name="CablePlanSheet" OrdinalPosition="18" Type="nvarchar" Length="4" Null="True"></Field18>
+        <Field19 Name="Length" OrdinalPosition="19" Type="Float" Length="" Null="True"></Field19>
+      </Fields>
+    </Table1>
+    <Table2 Name="Compartment">
+      <Fields Count="2">
+        <Field1 Name="Code" OrdinalPosition="1" Type="nvarchar" Length="8" Null="True"></Field1>
+        <Field2 Name="Description" OrdinalPosition="2" Type="nvarchar" Length="80" Null="True"></Field2>
+      </Fields>
+    </Table2>
+    <Table3 Name="Document">
+      <Fields Count="8">
+        <Field1 Name="CMMDocNo" OrdinalPosition="1" Type="nvarchar" Length="255" Null="False"></Field1>
+        <Field2 Name="rev_no" OrdinalPosition="2" Type="nvarchar" Length="255" Null="True"></Field2>
+        <Field3 Name="doc_No" OrdinalPosition="3" Type="nvarchar" Length="255" Null="False"></Field3>
+        <Field4 Name="Sheet_Count" OrdinalPosition="4" Type="nvarchar" Length="255" Null="True"></Field4>
+        <Field5 Name="Doc_Title" OrdinalPosition="5" Type="nvarchar" Length="255" Null="True"></Field5>
+        <Field6 Name="Path" OrdinalPosition="6" Type="nvarchar" Length="255" Null="True"></Field6>
+        <Field7 Name="Filename" OrdinalPosition="7" Type="nvarchar" Length="255" Null="True"></Field7>
+        <Field8 Name="SAString" OrdinalPosition="8" Type="nvarchar" Length="255" Null="True"></Field8>
+      </Fields>
+    </Table3>
+    <Table4 Name="Equipment">
+      <Fields Count="7">
+        <Field1 Name="Item" OrdinalPosition="1" Type="nvarchar" Length="12" Null="True"></Field1>
+        <Field2 Name="CMC" OrdinalPosition="2" Type="nvarchar" Length="50" Null="True"></Field2>
+        <Field3 Name="Description" OrdinalPosition="3" Type="nvarchar" Length="80" Null="True"></Field3>
+        <Field4 Name="Location" OrdinalPosition="4" Type="nvarchar" Length="50" Null="True"></Field4>
+        <Field5 Name="Fed From 1" OrdinalPosition="5" Type="nvarchar" Length="50" Null="True"></Field5>
+        <Field6 Name="Fed From 2" OrdinalPosition="6" Type="nvarchar" Length="50" Null="True"></Field6>
+        <Field7 Name="Fed From 3" OrdinalPosition="7" Type="nvarchar" Length="50" Null="True"></Field7>
+      </Fields>
+    </Table4>
+    <Table5 Name="Node">
+      <Fields Count="3">
+        <Field1 Name="CableNumber" OrdinalPosition="1" Type="nvarchar" Length="18" Null="True"></Field1>
+        <Field2 Name="SeqNo" OrdinalPosition="2" Type="smallint" Length="" Null="True"></Field2>
+        <Field3 Name="Name" OrdinalPosition="3" Type="nvarchar" Length="18" Null="True"></Field3>
+      </Fields>
+    </Table5>
+    <Table6 Name="NodeLocation">
+      <Fields Count="4">
+        <Field1 Name="StrippedDocNo" OrdinalPosition="1" Type="nvarchar" Length="255" Null="True"></Field1>
+        <Field2 Name="RevisionNo" OrdinalPosition="2" Type="nvarchar" Length="255" Null="True"></Field2>
+        <Field3 Name="Doc_No" OrdinalPosition="3" Type="nvarchar" Length="32" Null="True"></Field3>
+        <Field4 Name="Doc_Title" OrdinalPosition="4" Type="nvarchar" Length="140" Null="True"></Field4>
+      </Fields>
+    </Table6>
+  </Tables>
+</config>
