@@ -24,6 +24,10 @@ Cables This tree is a working copy of third-party source kept in Dave Robinson's
 
 Open `Cable Pull.sln` in Visual Studio.
 
+## Requirements
+
+- Visual Studio 2010, .NET Framework 4.0
+
 ## Attribution and provenance
 
 - **Assembly company:** Microsoft
