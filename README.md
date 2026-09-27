@@ -1,6 +1,6 @@
 # Cable Pull
 
-Cables This tree is a working copy of third-party source kept in Dave Robinson's Historical Dev archive. It is published for catalogue/reference; authorship stays with the original authors noted below.
+Cables This tree is a working copy of third-party source kept in my Historical Dev folder. It is published for catalogue/reference; authorship stays with the original authors noted below.
 
 **Source last updated:** 2010-10-12  
 **Language:** VB.NET  
@@ -9,7 +9,7 @@ Cables This tree is a working copy of third-party source kept in Dave Robinson's
 
 ## What it is
 
-Cables This tree is a working copy of third-party source kept in Dave Robinson's Historical Dev archive. It is published for catalogue/reference; authorship stays with the original authors noted below.
+Cables This tree is a working copy of third-party source kept in my Historical Dev folder. It is published for catalogue/reference; authorship stays with the original authors noted below.
 
 ## Solution structure
 
@@ -30,6 +30,7 @@ Open `Cable Pull.sln` in Visual Studio.
 
 ## Attribution and provenance
 
+my working copy from Historical Dev folder `Cable Pull`.
 - **Assembly company:** Microsoft
 - **Assembly copyright:** Copyright © Microsoft 2010
 
